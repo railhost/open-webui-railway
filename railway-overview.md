@@ -2,6 +2,8 @@
 
 Open WebUI is a self-hosted AI chat app that looks and works like ChatGPT. Chat with OpenAI, Claude through OpenRouter, Groq, Gemini or any OpenAI-compatible API, upload documents and ask questions about them, and share one instance with your team. Your chats stay on a server you control.
 
+![Open WebUI chatting with a model](https://cdn.openwebui.com/open-webui-demo.gif)
+
 ## About Hosting Open WebUI
 
 This template runs the official Open WebUI image in one Railway service with a volume. Chats, users, uploads and the document index live in SQLite on the volume, so redeploys keep them.
